@@ -19,6 +19,7 @@
 | Gustavo Lima Silva | 2025203029 |
 | Juan Luccas Gomes Razzano | 2026108904 |
 | Melany Kauane Souza Inácio | 2026207101 |
+| Renato Gomes Mistretta | 2025112839 |
 | Rodrigo Viana Camilo | 2025205319 |
 | Thiago Araújo Linhares Fidelis | 2025200106 |
 
