@@ -183,6 +183,8 @@ python tests/test_regras.py        # deve mostrar 6 linhas começando com "ok"
 
 <img src="assets/prints/tela-meu-municipio.png" alt="Tela Meu município" width="600">
 
+**Vídeo de demonstração (sem áudio, cerca de 1 min e 20 s):** [assets/video/demo-proxima-dose.mp4](assets/video/demo-proxima-dose.mp4)
+
 ## 9. Evolução desde o Checkpoint 1
 
 - Dados reais baixados e limpos (TabNet e calendário oficial 2026).
